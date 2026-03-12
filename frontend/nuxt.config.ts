@@ -10,6 +10,9 @@ export default defineNuxtConfig({
   devtools: { enabled: true },
   css: ['~/assets/css/main.css'],
   modules: ['@nuxtjs/tailwindcss'],
+  nitro: {
+    preset: 'netlify'
+  },
   runtimeConfig: {
     public: {
       siteUrl

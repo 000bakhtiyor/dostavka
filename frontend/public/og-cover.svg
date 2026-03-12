@@ -1,0 +1,32 @@
+<svg width="1200" height="630" viewBox="0 0 1200 630" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="630" rx="0" fill="#F8F1E6"/>
+  <rect x="36" y="36" width="1128" height="558" rx="32" fill="url(#bg)"/>
+  <circle cx="1060" cy="104" r="110" fill="#D86B34" fill-opacity="0.16"/>
+  <circle cx="177" cy="530" r="140" fill="#4D7B47" fill-opacity="0.12"/>
+  <rect x="82" y="86" width="264" height="56" rx="28" fill="#DFEAD8"/>
+  <text x="115" y="122" fill="#4D7B47" font-family="Verdana, Arial, sans-serif" font-size="28" font-weight="700">
+    Telegram orqali buyurtma
+  </text>
+  <text x="82" y="224" fill="#2E241B" font-family="Verdana, Arial, sans-serif" font-size="64" font-weight="800">
+    Lagandi Shop
+  </text>
+  <text x="82" y="300" fill="#D86B34" font-family="Verdana, Arial, sans-serif" font-size="64" font-weight="800">
+    Qarshi buyurtma nuqtasi
+  </text>
+  <text x="82" y="382" fill="#6F6254" font-family="Verdana, Arial, sans-serif" font-size="30" font-weight="500">
+    Mahsulotlarni ko'ring, Lagandi manzilini toping
+  </text>
+  <text x="82" y="425" fill="#6F6254" font-family="Verdana, Arial, sans-serif" font-size="30" font-weight="500">
+    va buyurtmani Telegramda yuboring.
+  </text>
+  <rect x="82" y="472" width="356" height="74" rx="22" fill="#2E241B"/>
+  <text x="118" y="518" fill="#FFF8EF" font-family="Verdana, Arial, sans-serif" font-size="30" font-weight="700">
+    @ochiq_savdo_uz
+  </text>
+  <defs>
+    <linearGradient id="bg" x1="70" y1="68" x2="1107" y2="548" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFF9F0"/>
+      <stop offset="1" stop-color="#F4E6D2"/>
+    </linearGradient>
+  </defs>
+</svg>

@@ -1,0 +1,5 @@
+export const phoneNumber = '+998914745099'
+export const phoneDisplay = '+998 91 474 50 99'
+export const telegramGroupUrl = 'https://t.me/ochiq_savdo_uz'
+export const telegramGroupHandle = '@ochiq_savdo_uz'
+export const telegramGroupAppUrl = 'tg://resolve?domain=ochiq_savdo_uz'
